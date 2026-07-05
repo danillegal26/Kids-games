@@ -1,0 +1,45 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: clamp(160px, 26vw, 240px);
+  height: clamp(180px, 28vw, 260px);
+  border-radius: 28px;
+  border: 5px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  padding: 16px;
+  gap: 10px;
+  transition: transform 0.12s, box-shadow 0.12s;
+  font-family: inherit;
+  animation: fadeIn 0.5s ease;
+}
+
+.card:hover {
+  transform: scale(1.06);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card:active {
+  transform: scale(0.97);
+}
+
+.emoji {
+  font-size: clamp(2.8rem, 9vw, 4.5rem);
+  line-height: 1;
+}
+
+.title {
+  font-size: clamp(1rem, 3.5vw, 1.4rem);
+  color: #fff;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.35);
+  font-weight: bold;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: clamp(0.8rem, 2.5vw, 1rem);
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+}
